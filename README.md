@@ -1,168 +1,181 @@
-# Awesome-Home-Healthcare-Platform
-
-## Top Home Healthcare Platforms Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**
-
-*Focused on Home Health & Home Care Agency Management, EVV, Scheduling, Clinical Documentation, OASIS/PDGM, Billing & Caregiver Coordination*
-
-**Last updated: August 2026**
-
-
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Home Healthcare / Home Care**. These systems help agencies manage skilled nursing, therapy, personal care, and hospice services delivered in the home — covering scheduling, Electronic Visit Verification (EVV), clinical documentation, care plans, billing, and caregiver/family coordination.
-
-
-
-**Examples** include AlayaCare, WellSky, Axxess, AxisCare, HHAeXchange, CareSmartz360, MatrixCare, KanTime, ClearCare, and Homecare Homebase (the category leaders).
-
-
-
-**Open-source emphasis**: Fully featured open-source home healthcare platforms are limited but growing. This section is expanded with the strongest available projects (including EVV-capable tools), adaptable open EHRs, and related care-management software that agencies or community organizations can self-host.
-
-
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saas-products)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
-
-| Platform | Description | Starting Price | Free Tier / Free Trial Limits |
-|---|---|---|---|
-| **[AlayaCare](https://www.alayacare.com/)** | Modern cloud platform for home health and home care agencies covering scheduling, EVV, clinical documentation, care management, and billing with strong AI-assisted features. | Starts at ~$1,000/month (base tier; scales based on agency size & modules) | No free forever plan or public trial (Guided live demo available upon request; no self-service trial) |
-| **[WellSky](https://wellsky.com/)** | Broad post-acute and home care portfolio (including former ClearCare and Kinnser capabilities) used by private-duty and skilled agencies for operations, clinical, and analytics. | Starts at ~$100 - $500/month (starter configurations; ~$1,000/month for standard clinical enterprise setups) | No free forever plan or standard trial (Guided demo upon request; occasional feature pilots for existing customers) |
-| **[Axxess](https://www.axxess.com/)** | Popular cloud-based home health, hospice, and home care EMR trusted by thousands of agencies for OASIS, PDGM, EVV, scheduling, and point-of-care documentation. | Starts at ~$899/month (base subscription tier) | No free forever plan or self-serve trial (Interactive product demo upon request) |
-| **[AxisCare](https://axiscare.com/)** | All-in-one platform focused on private-duty and personal-care agencies with strong caregiver management, family portals, EVV, and scheduling. | Starts at ~$325/month (base tier for small agencies) | No free forever plan or public trial (Live personalized demo upon request) |
-| **[HHAeXchange](https://www.hhaexchange.com/)** | Enterprise platform widely used for Medicaid-funded home care, with deep EVV, aggregator connections, and managed-care integrations. | Starts at ~$375/month (base agency subscription tier) | No free forever plan or free trial for agency suite (State-mandated EVV aggregator portal is free only for mandated Medicaid providers; full suite requires demo request) |
-| **[CareSmartz360](https://www.caresmartz360.com/)** | Home care software supporting scheduling, EVV, caregiver management, and operations for private-pay and mixed-payer agencies. | Starts at ~$10/month (base entry tier per active client/user; standard agency packages start ~$100/month) | No free forever plan or free trial (Interactive product demo available upon request) |
-| **[MatrixCare](https://www.matrixcare.com/)** | Enterprise post-acute and home health solutions with clinical, financial, and interoperability capabilities for multi-location operators. | Starts at ~$300/user/month (or ~$2,000/month baseline agency module tier) | No free forever plan or self-serve trial (Guided vendor walkthrough/demo upon request) |
-| **[KanTime](https://www.kantime.com/)** | Home health and hospice platform known for PDGM-aligned workflows, integrated scheduling, clinical documentation, and billing. | Starts at ~$2,000/month (base agency tier) | No free forever plan or free trial (Consultative live demo upon request) |
-| **[ClearCare (WellSky Personal Care)](https://wellsky.com/)** | Widely adopted private-duty home care platform (now under WellSky) focused on scheduling, caregiver coordination, family communication, and EVV. | Starts at ~$500/month (starter agency tier) | No free forever plan or standard trial (Guided product demo upon request) |
-| **[Homecare Homebase](https://hchb.com/)** | Market-leading platform for large home health and hospice organizations with deep clinical workflows, scheduling optimization, and revenue-cycle tools. | Starts at ~$1,500/month (base tier for smaller agencies; enterprise tiers scale to $5,000+ - $30,000+/month) | No free forever plan or trial (Custom enterprise demo upon request) |
-
-
-
-## Open-Source GitHub Projects
-
-- **[Folk Care](https://github.com/neighborhood-lab/folk-care)**  
-
-  Open-source home healthcare management platform with state-specific EVV compliance, scheduling, care plans, billing, and mobile caregiver support — designed for community-owned and self-hosted agencies.
-
-
-
-- **[OpenEMR](https://github.com/openemr/openemr)**  
-
-  The most popular open-source electronic health records and practice management system; can be extended or configured for home health workflows, scheduling, and clinical documentation.
-
-
-
-- **[Care (OHC Network)](https://github.com/ohcnetwork/care)**  
-
-  Open-source digital public good for decentralized healthcare administration, patient and facility management, telemedicine, and resource tracking — adaptable for community and home-based care scenarios.
-
-
-
-- **[IceHRM Home Health Edition (community forks)](https://github.com/)**  
-
-  Specialized open-source HR and workforce management adaptations aimed at home health staffing and caregiver coordination.
-
-
-
-- **[Home Health Care Management System prototypes](https://github.com/)**  
-
-  Community projects offering practice-management foundations for home health providers (scheduling, client records, basic clinical tracking).
-
-
-
-- **[Self-hosted medication and caregiver tools](https://github.com/)**  
-
-  Open tools for multi-patient medication tracking, adherence, and household care coordination that can complement agency platforms.
-
-
-
-- **[Open source EHR + scheduling stacks](https://github.com/)**  
-
-  Combinations of open EHRs, calendar/scheduling engines, and form builders configured for visit documentation and care plans.
-
-
-
-- **[EVV and GPS verification experiments](https://github.com/)**  
-
-  Open prototypes and libraries for location-based visit verification that agencies can adapt to local regulatory requirements.
-
-
-
-- **[FHIR-based care plan and referral tools](https://github.com/)**  
-
-  Open implementations supporting structured care plans, referrals, and interoperability relevant to home health.
-
-
-
-- **[Mobile caregiver apps and offline-first frameworks](https://github.com/)**  
-
-  Open mobile and progressive-web-app foundations used for point-of-care documentation in low-connectivity home settings.
-
-
-
-### Additional Strong Open-Source Options
-
-- Bahmni, OpenMRS, and other open health information systems adapted for community or home-based care.
-
-- Odoo / ERPNext modules customized for home care scheduling and invoicing.
-
-- Nextcloud + forms + calendar for lightweight care coordination in small agencies.
-
-- Open workflow engines for visit approval, incident reporting, and quality processes.
-
-- Data pipelines and dashboards (Metabase, Superset) for operational and quality reporting.
-
-
-
-**Frameworks for building custom systems**: Start with **Folk Care** (when EVV and home-care-specific features are required) or **OpenEMR** / **Care** as the clinical and administrative core. Add open scheduling, mobile/offline documentation, and state-compliant EVV logic. Use open billing or accounting modules for financial workflows and surface operational metrics in open BI tools. This approach provides full data ownership and lower cost for smaller or mission-driven agencies, but requires careful configuration for OASIS/PDGM, payer rules, and regulatory EVV mandates that commercial platforms handle out of the box.
-
-
-
-## How to Contribute
-
-1. Fork the repo.
-
-2. Add/edit entries in `README.md` (follow existing format).
-
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-
-4. Submit PR with a short explanation.
-
-
-
-Star the repo if you find it useful!
-
-
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
-
-- Home healthcare platforms handle protected health information and must comply with HIPAA, state EVV mandates, Medicare/Medicaid rules (including OASIS and PDGM where applicable), and licensing requirements. Open-source solutions offer transparency and ownership but still need proper security hardening, legal review, and clinical validation before production use.
-
-- Always verify that any system meets the specific regulatory and payer requirements of your agency and jurisdictions.
-
-
+﻿<p align="center">
+  <img src="./assets/banner.svg" alt="Awesome Home Healthcare Platform Banner" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Home-Healthcare-Platform/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Home-Healthcare-Platform?style=flat-square&color=gold" alt="Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Home-Healthcare-Platform/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Home-Healthcare-Platform?style=flat-square&color=blue" alt="Forks"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Home-Healthcare-Platform/issues"><img src="https://img.shields.io/github/issues/ishandutta2007/Awesome-Home-Healthcare-Platform?style=flat-square&color=green" alt="Issues"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Home-Healthcare-Platform/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
 
 ---
 
-**Made for home health and home care agencies, clinicians, and technology teams seeking flexible care-delivery platforms.**
+# 🏥 Awesome Home Healthcare Platform 🩺
 
-Let's make high-quality home-based care technology more accessible and community-supported.
+> 🚀 **A curated directory of leading SaaS platforms and open-source software powering home health, hospice, palliative, private duty, and personal care operations.**
+
+[![Curated with Care](https://img.shields.io/badge/Maintained%20with-❤️-ff69b4?style=flat-square)](#)
+[![Status](https://img.shields.io/badge/Status-Active%20%26%20Updated-success?style=flat-square)](#)
+[![License](https://img.shields.io/badge/License-CC0--1.0-lightgrey.svg?style=flat-square)](LICENSE)
+
+---
+
+## 📖 Overview & Ecosystem Guide
+
+This repository tracks enterprise **SaaS solutions** and modular **open-source projects** designed specifically for **Home Healthcare, Home Care, Hospice, and Community Health Management**.
+
+These systems empower post-acute agencies, healthcare organizations, and technology teams to orchestrate:
+- 📡 **Electronic Visit Verification (EVV)** — GPS and telephony verification compliant with the 21st Century Cures Act.
+- 🩺 **Clinical Charting & OASIS-E / PDGM** — Point-of-care clinical documentation, assessment guidance, and predictive Medicare billing logic.
+- 📅 **Intelligent Caregiver Scheduling & Dispatch** — Real-time matching, route optimization, shift coordination, and overtime controls.
+- 💳 **Claims, Billing & Payroll Automation** — Multi-payer support (Medicare, Medicaid, Private Insurance, VA, Private-Pay) with automatic 837/835 EDI handling.
+- 📱 **Mobile Caregiver & Family Engagement Portals** — Offline-capable mobile apps, care plan adherence, vital tracking, and family transparency.
+
+---
+
+## 📑 Table of Contents
+
+- [🏢 SaaS & Hosted Platforms](#-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🛠️ Architectural Stacks for Self-Hosted Systems](#️-architectural-stacks-for-self-hosted-systems)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [⚖️ Disclaimer & Compliance](#️-disclaimer--compliance)
+
+---
+
+## 🏢 SaaS/Hosted Platforms
+
+The following matrix compares the category leaders in home health, hospice, and private-duty agency software. Entries are **sorted in descending order by company market size (valuation / annual revenue)**.
+
+| Platform | Market Size / Valuation / Revenue | Description | Starting Pricing | Free Tier / Free Trial Limits |
+|---|---|---|---|---|
+| **[WellSky](https://wellsky.com/)** | 📈 **~$3B+ Valuation** <br> *(~$801M Annual Revenue; backed by TPG & Leonard Green)* | Enterprise post-acute EHR ecosystem (including Kinnser & ClearCare capabilities) for home health, hospice, and therapy operations. | Starts at **~$100 – $500/month** (basic configurations; **~$1,000/mo** for standard clinical enterprise packages) | 🚫 No free forever tier or standard trial (Guided live product demo upon request; occasional feature pilots for clients) |
+| **[Homecare Homebase](https://hchb.com/)** | 📈 **~$2B Valuation** <br> *(~$269M Annual Revenue; Hearst Health subsidiary)* | Premier enterprise cloud EHR trusted by top national home health and hospice chains with advanced OASIS-E/PDGM workflows and RCM. | Starts at **~$1,500/month** (base agency package; enterprise scales to $5,000+ – $30,000+/mo) | 🚫 No free forever tier or public trial (Interactive custom enterprise demonstration upon request) |
+| **[MatrixCare](https://www.matrixcare.com/)** | 📈 **~$750M Valuation** <br> *(~$220M Annual Revenue; Frazier Healthcare / ResMed)* | Comprehensive post-acute and home health EHR providing interoperable EHR workflows, automated billing, and compliance reporting. | Starts at **~$300/user/month** (or **~$2,000/month** baseline agency module tier) | 🚫 No free forever tier or self-serve trial (Guided vendor walkthrough/demo available upon request) |
+| **[AlayaCare](https://www.alayacare.com/)** | 📈 **~$700M+ USD ($900M+ CAD) Valuation** <br> *(~$100M ARR; backed by Inovia & CDPQ)* | Modern cloud-native home health and personal care management software featuring AI-assisted scheduling, EVV, and mobile clinical point-of-care. | Starts at **~$1,000/month** (base platform tier; scales based on caregiver volume and modules) | 🚫 No free forever tier or self-serve trial (Full guided product demo upon request) |
+| **[Axxess](https://www.axxess.com/)** | 📈 **~$525M Annual Revenue** <br> *(Leading bootstrapped healthcare technology firm)* | Widely deployed cloud EHR platform for home health, hospice, and home care agencies with built-in OASIS, PDGM, EVV, and RCM. | Starts at **~$899/month** (base subscription package) | 🚫 No free forever tier or trial (Comprehensive consultative demo upon request) |
+| **[ClearCare (WellSky Personal Care)](https://wellsky.com/)** | 📈 **~$250M Valuation** <br> *(~$70M+ ARR; WellSky Personal Care division)* | Industry benchmark operating system for private-duty home care agencies, with automated caregiver shift matching and family portals. | Starts at **~$500/month** (starter private-duty agency package) | 🚫 No free forever tier or standard trial (Guided live product demonstration upon request) |
+| **[HHAeXchange](https://www.hhaexchange.com/)** | 📈 **~$250M+ Valuation** <br> *(~$38M – $50M+ Annual Revenue; backed by Cressey & Co & TA Associates)* | Payer-connected Medicaid home care management platform featuring state EVV aggregation, caregiver compliance tracking, and e-billing. | Starts at **~$375/month** (base agency subscription tier) | 🚫 No free forever tier for full agency suite (State-mandated EVV data entry portal is free only for compliant Medicaid providers; full suite requires demo) |
+| **[KanTime](https://www.kantime.com/)** | 📈 **~$150M+ Valuation** <br> *(~$37M Annual Revenue; Strategic Growth Backed)* | Enterprise home health, pediatric, and hospice EHR software with specialized intake workflows, QA review engines, and automated billing. | Starts at **~$2,000/month** (base agency license tier) | 🚫 No free forever tier or free trial (Consultative live product demo upon request) |
+| **[AxisCare](https://axiscare.com/)** | 📈 **~$25M – $35M Annual Revenue** <br> *(Backed by LLR Partners)* | All-in-one non-medical home care software providing GPS EVV, scheduling automation, applicant tracking, and real-time family transparency. | Starts at **~$325/month** (base tier for emerging agencies) | 🚫 No free forever tier or public trial (Personalized one-on-one live demonstration upon request) |
+| **[CareSmartz360](https://www.caresmartz360.com/)** | 📈 **~$10M – $15M Annual Revenue** <br> *(Privately held by Cignex / Datamatics)* | Cloud-based home care management software designed for emerging and independent agencies managing scheduling, EVV, and hybrid billing. | Starts at **~$10/month** (entry tier per active client/user; baseline packages start **~$100/month**) | 🚫 No free forever tier or free trial (Interactive platform demo available upon request) |
+
+---
+
+## 🔓 Open-Source GitHub Projects
+
+Explore open-source electronic health records, FHIR platforms, telehealth systems, and EVV engines that can be self-hosted or customized for home health agencies. 
+
+Repositories are **sorted in descending order by GitHub star count**.
+
+1. **[HospitalRun Frontend](https://github.com/HospitalRun/hospitalrun-frontend)** [![GitHub stars](https://img.shields.io/github/stars/HospitalRun/hospitalrun-frontend?style=social&color=white)](https://github.com/HospitalRun/hospitalrun-frontend/stargazers)  
+   🩺 *Offline-first open-source electronic health record (EHR) and healthcare facility software designed for low-connectivity environments and field visits.*
+
+2. **[OpenEMR](https://github.com/openemr/openemr)** [![GitHub stars](https://img.shields.io/github/stars/openemr/openemr?style=social&color=white)](https://github.com/openemr/openemr/stargazers)  
+   🏥 *The most popular ONC-certified open-source electronic health records and medical practice management system; highly customizable for home healthcare visits, scheduling, clinical documentation, and electronic billing.*
+
+3. **[Synthea Patient Generator](https://github.com/synthetichealth/synthea)** [![GitHub stars](https://img.shields.io/github/stars/synthetichealth/synthea?style=social&color=white)](https://github.com/synthetichealth/synthea/stargazers)  
+   🔬 *Synthetic patient generator that simulates realistic longitudinal medical histories, home health episodes, and chronic disease trajectories in FHIR and C-CDA formats.*
+
+4. **[Medplum](https://github.com/medplum/medplum)** [![GitHub stars](https://img.shields.io/github/stars/medplum/medplum?style=social&color=white)](https://github.com/medplum/medplum/stargazers)  
+   ⚡ *Developer-first, FHIR-native healthcare platform and EHR backend used to build custom digital health apps, automated home-visit workflows, and patient/caregiver portals.*
+
+5. **[HAPI FHIR](https://github.com/hapifhir/hapi-fhir)** [![GitHub stars](https://img.shields.io/github/stars/hapifhir/hapi-fhir?style=social&color=white)](https://github.com/hapifhir/hapi-fhir/stargazers)  
+   🌐 *The complete open-source Java implementation of the HL7 FHIR healthcare standard, powering health data interoperability, remote patient data exchange, and care coordination servers.*
+
+6. **[OpenMRS Core](https://github.com/openmrs/openmrs-core)** [![GitHub stars](https://img.shields.io/github/stars/openmrs/openmrs-core?style=social&color=white)](https://github.com/openmrs/openmrs-core/stargazers)  
+   💊 *Modular open-source enterprise electronic medical record system platform adapted worldwide for clinical workflows, community outreach, and home-based patient follow-up.*
+
+7. **[Google FHIR](https://github.com/google/fhir)** [![GitHub stars](https://img.shields.io/github/stars/google/fhir?style=social&color=white)](https://github.com/google/fhir/stargazers)  
+   🧬 *Open-source tools, schema implementations, and protocol buffer utilities for building scalable healthcare data pipelines, care analytics, and FHIR-based validation.*
+
+8. **[Care (OHC Network)](https://github.com/ohcnetwork/care)** [![GitHub stars](https://img.shields.io/github/stars/ohcnetwork/care?style=social&color=white)](https://github.com/ohcnetwork/care/stargazers)  
+   🤝 *Digital public good for decentralized healthcare administration, patient triage, telemetry/vitals tracking, telemedicine, and community home-care follow-up.*
+
+9. **[EHRbase](https://github.com/ehrbase/ehrbase)** [![GitHub stars](https://img.shields.io/github/stars/ehrbase/ehrbase?style=social&color=white)](https://github.com/ehrbase/ehrbase/stargazers)  
+   💾 *Open-source clinical data repository compliant with openEHR clinical modeling standards, providing structured longitudinal health records for distributed care teams.*
+
+10. **[SMART on FHIR Client JS](https://github.com/smart-on-fhir/client-js)** [![GitHub stars](https://img.shields.io/github/stars/smart-on-fhir/client-js?style=social&color=white)](https://github.com/smart-on-fhir/client-js/stargazers)  
+    📱 *JavaScript client library for building SMART-on-FHIR web and mobile applications, enabling caregiver apps to authenticate and communicate securely with EHR systems.*
+
+11. **[Samply Blaze](https://github.com/samply/blaze)** [![GitHub stars](https://img.shields.io/github/stars/samply/blaze?style=social&color=white)](https://github.com/samply/blaze/stargazers)  
+    🔥 *Ultra-fast, low-memory FHIR server optimized for Clinical Quality Language (CQL) execution, population health analytics, and distributed healthcare setups.*
+
+12. **[Folk Care](https://github.com/neighborhood-lab/folk-care)** [![GitHub stars](https://img.shields.io/github/stars/neighborhood-lab/folk-care?style=social&color=white)](https://github.com/neighborhood-lab/folk-care/stargazers)  
+    🏡 *Dedicated open-source home healthcare platform designed for agency management, featuring state-specific Electronic Visit Verification (EVV), visit scheduling, and mobile care plans.*
+
+---
+
+## 🛠️ Architectural Stacks for Self-Hosted Systems
+
+When architecting a custom or hybrid home health management platform, consider these proven open-source building blocks:
+
+```mermaid
+flowchart TD
+    subgraph ClientLayer ["📱 Point-of-Care & Mobile Layer"]
+        A1["Caregiver Mobile App (Offline PWA / React Native)"]
+        A2["Patient & Family Transparency Portal"]
+        A3["GPS / Geofenced EVV Check-In Engine"]
+    end
+
+    subgraph APILayer ["🌐 API & Interoperability Gateway"]
+        B1["SMART-on-FHIR Auth & Gateway"]
+        B2["HL7 FHIR API (Medplum / HAPI FHIR / Blaze)"]
+    end
+
+    subgraph CoreClinical ["🩺 Core Clinical & Scheduling Core"]
+        C1["OpenEMR / OpenMRS / Folk Care"]
+        C2["OASIS-E Assessment & Care Plan Engine"]
+        C3["Caregiver Matching & Shift Scheduling Engine"]
+    end
+
+    subgraph StorageBilling ["💳 Data & Revenue Management"]
+        D1["openEHR Repository (EHRbase) / Postgres"]
+        D2["EDI 837/835 Claims Generator & Billing Modules"]
+        D3["BI Dashboards (Metabase / Apache Superset)"]
+    end
+
+    ClientLayer --> APILayer
+    APILayer --> CoreClinical
+    CoreClinical --> StorageBilling
+```
+
+---
+
+## 🤝 How to Contribute
+
+Contributions from the healthtech and home care community are warmly welcome!
+
+1. 🍴 **Fork the repository** on GitHub.
+2. 🌿 **Create a new branch**: `git checkout -b add-platform-name`.
+3. 📝 **Add or update the entry** in `README.md` following our structured format:
+   - For SaaS: Include Platform Name, Market Size/Revenue, Description, Specific Starting Price, and Specific Free Tier/Trial Limits.
+   - For Open-Source: Include Repo Name, Star Badge linking to stargazers (`style=social&color=white`), and a concise description.
+4. 🚀 **Commit your changes**: `git commit -m "Add [Platform Name]"`.
+5. 📬 **Open a Pull Request** with a brief summary of the software and why it belongs in the list.
+
+---
+
+## ⭐ Star History
+
+[![Star History Chart](https://star-history.dera.page/svg?repos=ishandutta2007/Awesome-Home-Healthcare-Platform&type=date&legend=top-left)](https://star-history.dera.page/#ishandutta2007/Awesome-Home-Healthcare-Platform&type=date&legend=top-left)
+
+---
+
+## ⚖️ Disclaimer & Compliance
+
+- 🛡️ **Regulatory Disclaimer:** Home health and personal care software systems handle Protected Health Information (PHI) subject to HIPAA regulations, the 21st Century Cures Act (EVV mandates), state licensure rules, and CMS Medicare/Medicaid payment guidelines (e.g., OASIS-E, PDGM, HOPE).
+- 🧪 **Clinical Validation:** Open-source components must undergo comprehensive security hardening, access audits, and clinical workflow validation before deployment in live patient care environments.
+- 📌 **Vendor Independence:** This repository is an independent community resource and does not constitute a legal or clinical endorsement of any commercial platform.
+
+---
+
+<p align="center">
+  <b>🌟 Star this repository if you find it helpful for your home healthcare technology research! 🌟</b><br>
+  <sub>Built with ❤️ for home health agencies, hospice teams, clinicians, and healthtech developers.</sub>
+</p>
