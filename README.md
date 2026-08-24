@@ -40,63 +40,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-- **[AlayaCare](https://www.alayacare.com/)**  
-
-  Modern cloud platform for home health and home care agencies covering scheduling, EVV, clinical documentation, care management, and billing with strong AI-assisted features.
-
-
-
-- **[WellSky](https://wellsky.com/)**  
-
-  Broad post-acute and home care portfolio (including former ClearCare and Kinnser capabilities) used by private-duty and skilled agencies for operations, clinical, and analytics.
-
-
-
-- **[Axxess](https://www.axxess.com/)**  
-
-  Popular cloud-based home health, hospice, and home care EMR trusted by thousands of agencies for OASIS, PDGM, EVV, scheduling, and point-of-care documentation.
-
-
-
-- **[AxisCare](https://axiscare.com/)**  
-
-  All-in-one platform focused on private-duty and personal-care agencies with strong caregiver management, family portals, EVV, and scheduling.
-
-
-
-- **[HHAeXchange](https://www.hhaexchange.com/)**  
-
-  Enterprise platform widely used for Medicaid-funded home care, with deep EVV, aggregator connections, and managed-care integrations.
-
-
-
-- **[CareSmartz360](https://www.caresmartz360.com/)**  
-
-  Home care software supporting scheduling, EVV, caregiver management, and operations for private-pay and mixed-payer agencies.
-
-
-
-- **[MatrixCare](https://www.matrixcare.com/)**  
-
-  Enterprise post-acute and home health solutions with clinical, financial, and interoperability capabilities for multi-location operators.
-
-
-
-- **[KanTime](https://www.kantime.com/)**  
-
-  Home health and hospice platform known for PDGM-aligned workflows, integrated scheduling, clinical documentation, and billing.
-
-
-
-- **[ClearCare (WellSky Personal Care)](https://wellsky.com/)**  
-
-  Widely adopted private-duty home care platform (now under WellSky) focused on scheduling, caregiver coordination, family communication, and EVV.
-
-
-
-- **[Homecare Homebase](https://hchb.com/)**  
-
-  Market-leading platform for large home health and hospice organizations with deep clinical workflows, scheduling optimization, and revenue-cycle tools.
+| Platform | Description | Starting Price | Free Tier / Free Trial Limits |
+|---|---|---|---|
+| **[AlayaCare](https://www.alayacare.com/)** | Modern cloud platform for home health and home care agencies covering scheduling, EVV, clinical documentation, care management, and billing with strong AI-assisted features. | Starts at ~$1,000/month (base tier; scales based on agency size & modules) | No free forever plan or public trial (Guided live demo available upon request; no self-service trial) |
+| **[WellSky](https://wellsky.com/)** | Broad post-acute and home care portfolio (including former ClearCare and Kinnser capabilities) used by private-duty and skilled agencies for operations, clinical, and analytics. | Starts at ~$100 - $500/month (starter configurations; ~$1,000/month for standard clinical enterprise setups) | No free forever plan or standard trial (Guided demo upon request; occasional feature pilots for existing customers) |
+| **[Axxess](https://www.axxess.com/)** | Popular cloud-based home health, hospice, and home care EMR trusted by thousands of agencies for OASIS, PDGM, EVV, scheduling, and point-of-care documentation. | Starts at ~$899/month (base subscription tier) | No free forever plan or self-serve trial (Interactive product demo upon request) |
+| **[AxisCare](https://axiscare.com/)** | All-in-one platform focused on private-duty and personal-care agencies with strong caregiver management, family portals, EVV, and scheduling. | Starts at ~$325/month (base tier for small agencies) | No free forever plan or public trial (Live personalized demo upon request) |
+| **[HHAeXchange](https://www.hhaexchange.com/)** | Enterprise platform widely used for Medicaid-funded home care, with deep EVV, aggregator connections, and managed-care integrations. | Starts at ~$375/month (base agency subscription tier) | No free forever plan or free trial for agency suite (State-mandated EVV aggregator portal is free only for mandated Medicaid providers; full suite requires demo request) |
+| **[CareSmartz360](https://www.caresmartz360.com/)** | Home care software supporting scheduling, EVV, caregiver management, and operations for private-pay and mixed-payer agencies. | Starts at ~$10/month (base entry tier per active client/user; standard agency packages start ~$100/month) | No free forever plan or free trial (Interactive product demo available upon request) |
+| **[MatrixCare](https://www.matrixcare.com/)** | Enterprise post-acute and home health solutions with clinical, financial, and interoperability capabilities for multi-location operators. | Starts at ~$300/user/month (or ~$2,000/month baseline agency module tier) | No free forever plan or self-serve trial (Guided vendor walkthrough/demo upon request) |
+| **[KanTime](https://www.kantime.com/)** | Home health and hospice platform known for PDGM-aligned workflows, integrated scheduling, clinical documentation, and billing. | Starts at ~$2,000/month (base agency tier) | No free forever plan or free trial (Consultative live demo upon request) |
+| **[ClearCare (WellSky Personal Care)](https://wellsky.com/)** | Widely adopted private-duty home care platform (now under WellSky) focused on scheduling, caregiver coordination, family communication, and EVV. | Starts at ~$500/month (starter agency tier) | No free forever plan or standard trial (Guided product demo upon request) |
+| **[Homecare Homebase](https://hchb.com/)** | Market-leading platform for large home health and hospice organizations with deep clinical workflows, scheduling optimization, and revenue-cycle tools. | Starts at ~$1,500/month (base tier for smaller agencies; enterprise tiers scale to $5,000+ - $30,000+/month) | No free forever plan or trial (Custom enterprise demo upon request) |
 
 
 
